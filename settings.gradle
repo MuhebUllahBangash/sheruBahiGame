@@ -1,0 +1,2 @@
+include ':android', ':core'
+rootProject.name = 'SheruBhaiGame'

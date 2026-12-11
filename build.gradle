@@ -1,0 +1,26 @@
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.5.2'
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.24"
+    }
+}
+
+allprojects {
+    version = '1.0.0'
+    ext {
+        appName = "Sheru Bhai"
+        gdxVersion = project.findProperty('gdxVersion') ?: '1.13.1'
+        kotlinVersion = project.findProperty('kotlinVersion') ?: '1.9.24'
+    }
+    repositories {
+        mavenLocal()
+        google()
+        mavenCentral()
+        maven { url "https://jitpack.io" }
+    }
+}
